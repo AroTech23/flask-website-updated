@@ -3,12 +3,13 @@ from pyexpat.errors import messages
 from flask import Flask, render_template,request
 import requests
 import smtplib
-my_email='ngongarnold565@gmail.com'
-password='ywlxrbisvymbmjzu'
+
+password='YOUR-GOOGLE -APP PASSWORD'
+my_email='MAIL-TO RECEIVE TEXT'
 
 
 
-#USE YOUR OWN npoint LINK! ADD AN IMAGE URL FOR YOUR POST. 👇
+
 posts = requests.get("https://api.npoint.io/c790b4d5cab58020d391").json()
 
 app = Flask(__name__)
@@ -38,7 +39,7 @@ def contact():
             connection.login(user=my_email, password=password)
             connection.sendmail(
                 from_addr=email,
-                to_addrs='ngongarnold86@gmail.com',
+                to_addrs='MAIL-TO-RECEIVE-MESSAGE',
                 msg=f'Subject:New message\n\nName: {name}\n Email:{email}\n Phone:{phone}\n Message:{message}')
 
         return render_template('contact.html',change=True)
