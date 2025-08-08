@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Pytest / Coverage
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Environment variables
+.env
+*.env
+
+# Log files
+*.log
+
+# Flask-related
+instance/
+*.db
+*.sqlite3
+
+# Compiled HTML / CSS / JS (optional)
+static/*.map
+
+# Jupyter Notebooks checkpoints (if any)
+.ipynb_checkpoints/
